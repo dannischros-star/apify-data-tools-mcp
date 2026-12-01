@@ -1,5 +1,9 @@
 # apify-data-tools-mcp
 
+[![dannischros-star/apify-data-tools-mcp MCP server](https://glama.ai/mcp/servers/dannischros-star/apify-data-tools-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dannischros-star/apify-data-tools-mcp)
+
+> Listed on the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.dannischros-star/apify-data-tools-mcp` and on [Glama](https://glama.ai/mcp/servers/dannischros-star/apify-data-tools-mcp).
+
 Lightweight open-source Python MCP stdio server wrapping six pay-per-result public-API data Actors on [Apify](https://apify.com/topaz_anemone):
 
 - **SEC EDGAR** Form 4 insider buys/sells (with dollar values & Rule 10b5-1 flags) and Form D startup funding rounds
