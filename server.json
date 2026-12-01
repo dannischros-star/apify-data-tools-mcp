@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dannischros-star/apify-data-tools-mcp",
+  "title": "Apify Data Tools MCP",
+  "description": "SEC EDGAR, TradingView screener, Polymarket/Kalshi odds, academic papers, Telegram & dev trends.",
+  "version": "0.1.0",
+  "websiteUrl": "https://apify.com/topaz_anemone",
+  "repository": {
+    "url": "https://github.com/dannischros-star/apify-data-tools-mcp",
+    "source": "github",
+    "id": "1478899277"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/dannischros-star/apify-data-tools-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=topaz_anemone/sec-edgar-filings-mcp,topaz_anemone/prediction-markets-mcp,topaz_anemone/tradingview-screener-mcp,topaz_anemone/academic-research-mcp-pro,topaz_anemone/telegram-channel-monitor-pro,topaz_anemone/tech-launch-intel-mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional with Apify OAuth; otherwise pass 'Bearer <APIFY_TOKEN>' from console.apify.com/settings/integrations.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
