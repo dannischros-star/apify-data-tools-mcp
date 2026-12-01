@@ -1,0 +1,22 @@
+# Smithery configuration file: https://smithery.ai/docs/config#smitheryyaml
+
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - apifyToken
+    properties:
+      apifyToken:
+        type: string
+        description: "Apify API token from https://console.apify.com/settings/integrations"
+  commandFunction: |-
+    (config) => ({
+      command: "python",
+      args: ["-m", "apify_data_tools_mcp"],
+      env: {
+        APIFY_TOKEN: config.apifyToken,
+      },
+    })
+  exampleConfig:
+    apifyToken: "apify_api_example_token"

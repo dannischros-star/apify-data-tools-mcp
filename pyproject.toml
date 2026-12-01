@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "apify-data-tools-mcp"
+version = "0.1.0"
+description = "MCP stdio server wrapping six pay-per-result public-API data Actors on Apify: SEC EDGAR Form 4/D, Polymarket/Kalshi arbitrage, TradingView screener, academic papers, Telegram monitor, and dev trends."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "dannischros-star" },
+]
+keywords = [
+    "mcp",
+    "mcp-server",
+    "apify",
+    "sec-edgar",
+    "prediction-markets",
+    "tradingview",
+    "academic-search",
+    "telegram",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+]
+dependencies = [
+    "mcp>=1.2.0",
+    "httpx>=0.27.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/dannischros-star/apify-data-tools-mcp"
+Repository = "https://github.com/dannischros-star/apify-data-tools-mcp"
+Issues = "https://github.com/dannischros-star/apify-data-tools-mcp/issues"
+"Apify Actors Source" = "https://github.com/dannischros-star/apify-mcp-actors"
+
+[project.scripts]
+apify-data-tools-mcp = "apify_data_tools_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/apify_data_tools_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
